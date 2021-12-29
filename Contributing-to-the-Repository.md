@@ -1,27 +1,27 @@
 ## To contribute to feature development:
-- Assign oneself to the selected GitHub Issue and mark it as "In Progress".
+- Assign oneself to the selected [GitHub Issue](../../issues) and mark it as "In Progress".
 - Create a `local/feature` branch, tracking `origin/feature`.
 - Develop and test locally, regularly committing and pushing changes to `origin/feature`.
 
 #### Once complete:
-- Create a GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys `origin/feature` to a new Heroku Review App)*.
-- Request a GitHub Pull Request review, and jointly test the Heroku Review App.
-- Create and triage any new issues in GitHub, updating origin/feature as necessary.
+- Create a [GitHub Pull Request](../../pulls) from `origin/feature` to `origin/staging` *(auto-deploys `origin/feature` to a new [Heroku Review App](https://devcenter.heroku.com/articles/github-integration-review-apps))*.
+- Request a review for the Pull Request in GitHub, and jointly test the [Heroku Review App](https://devcenter.heroku.com/articles/github-integration-review-apps).
+- Create and triage any new [GitHub Issues](../../issues), updating `origin/feature` as necessary.
 
 #### Once approved:
-- Merge the GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys `origin/staging` to the Heroku Staging instance)*.
+- Merge the [GitHub Pull Request](../../pulls) from `origin/feature` to `origin/staging` *(auto-deploys `origin/staging` to the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines))*.
 - Alert other developers to pull and rebase all `local/feature` branches on `origin/staging`.
 
 ## To release a set of features to Production:
 - Triage and prioritize features for development for the release.
-- Create a GitHub Pre-Release and provide a new SemVer tag `vX.X.X` to be created on publish.
+- Create a [GitHub Pre-Release](../../releases) and provide a new [SemVer](https://semver.org/) tag `vX.X.X` to be created on publish.
 - Jointly develop feature branches and merge to `origin/staging` *(see above)*.
 
 #### Once complete:
-- Create a GitHub Pull Request from `origin/staging` to `origin/main`.
-- Request a GitHub Pull Request review, and jointly test the Heroku Staging Instance *(full integration and regression testing)*.
-- Create and triage any new issues in GitHub, iterating development as necessary.
+- Create a [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main`.
+- Request a review for the Pull Request in GitHub, and jointly test the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines) *(full integration and regression testing)*.
+- Create and triage any new [GitHub Issues](../../issues), iterating development as necessary.
 
 #### Once approved:
-- Merge the GitHub Pull Request from `origin/staging` to `origin/main` *(auto-deploys `origin/main` to the Heroku Staging instance)*.
-- Publish the GitHub Release.
+- Merge the [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main` *(auto-deploys `origin/main` to the [Heroku Production environment](https://devcenter.heroku.com/articles/pipelines))*.
+- Publish the [GitHub Release](../../releases).
