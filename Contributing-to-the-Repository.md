@@ -5,8 +5,9 @@
 
 #### Once complete:
 - Create a [GitHub Pull Request](../../pulls) from `origin/feature` to `origin/staging` *(auto-deploys `origin/feature` to a new [Heroku Review App](https://devcenter.heroku.com/articles/github-integration-review-apps))*.
-- Request a review for the Pull Request in GitHub, and jointly test the [Heroku Review App](https://devcenter.heroku.com/articles/github-integration-review-apps).
-- Create and triage any new [GitHub Issues](../../issues), updating `origin/feature` as necessary.
+- Assign a reviewer to the Pull Request in GitHub and mark the selected [GitHub Issue](../../issues) as "Pending Approval".
+- Jointly test the [Heroku Review App](https://devcenter.heroku.com/articles/github-integration-review-apps).
+- Create and triage any new [GitHub Issues](../../issues), iterate development, and update `origin/feature` as necessary.
 
 #### Once approved:
 - Merge the [GitHub Pull Request](../../pulls) from `origin/feature` to `origin/staging` *(auto-deploys `origin/staging` to the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines))*.
@@ -19,8 +20,9 @@
 
 #### Once complete:
 - Create a [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main`.
-- Request a review for the Pull Request in GitHub, and jointly test the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines) *(full integration and regression testing)*.
-- Create and triage any new [GitHub Issues](../../issues), iterating development as necessary.
+- Assign a reviewer to the Pull Request in GitHub.
+- Jointly test the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines) *(full integration and regression testing)*.
+- Create and triage any new [GitHub Issues](../../issues), creating new feature branches to resolve blocking issues as necessary.
 
 #### Once approved:
 - Merge the [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main` *(auto-deploys `origin/main` to the [Heroku Production environment](https://devcenter.heroku.com/articles/pipelines))*.
