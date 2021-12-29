@@ -4,12 +4,12 @@
 - Develop and test locally, regularly committing and pushing changes to `origin/feature`.
 
 #### Once complete:
-- Create a GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys origin/feature to a new Heroku Review App)*.
+- Create a GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys `origin/feature` to a new Heroku Review App)*.
 - Request a GitHub Pull Request review, and jointly test the Heroku Review App.
 - Create and triage any new issues in GitHub, updating origin/feature as necessary.
 
 #### Once approved:
-- Merge the GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys origin/staging to the Heroku Staging instance)*.
+- Merge the GitHub Pull Request from `origin/feature` to `origin/staging` *(auto-deploys `origin/staging` to the Heroku Staging instance)*.
 - Alert other developers to pull and rebase all `local/feature` branches on `origin/staging`.
 
 ## To release a set of features to Production:
@@ -23,5 +23,5 @@
 - Create and triage any new issues in GitHub, iterating development as necessary.
 
 #### Once approved:
-- Merge the GitHub Pull Request from `origin/staging` to `origin/main` *(auto-deploys to the Heroku Staging instance)*.
+- Merge the GitHub Pull Request from `origin/staging` to `origin/main` *(auto-deploys `origin/main` to the Heroku Staging instance)*.
 - Publish the GitHub Release.
