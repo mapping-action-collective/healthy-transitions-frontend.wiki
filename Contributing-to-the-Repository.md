@@ -22,7 +22,7 @@
 - Create a [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main`.
 - Assign a reviewer to the Pull Request in GitHub.
 - Jointly test the [Heroku Staging environment](https://devcenter.heroku.com/articles/pipelines) *(full integration and regression testing)*.
-- Create and triage any new [GitHub Issues](../../issues), creating new feature branches to resolve blocking issues as necessary.
+- Create and triage any new [GitHub Issues](../../issues), starting over with new feature branches to resolve issues as necessary.
 
 #### Once approved:
 - Merge the [GitHub Pull Request](../../pulls) from `origin/staging` to `origin/main` *(auto-deploys `origin/main` to the [Heroku Production environment](https://devcenter.heroku.com/articles/pipelines))*.
