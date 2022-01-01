@@ -15,7 +15,7 @@
 
 # To release a set of features to Production:
 - Triage and prioritize features for development for the release.
-- Create a [GitHub Pre-Release](../../releases) and provide a new [SemVer](https://semver.org/) tag `vX.X.X` to be created on publish.
+- Create a [GitHub Release Draft](../../releases) and provide a new [SemVer](https://semver.org/) tag `vX.X.X` to be created on publish.
 - Jointly develop feature branches and merge to `origin/staging` *(see above)*.
 
 #### Once complete:
